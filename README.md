@@ -23,3 +23,4 @@ If you have a high-performance PC rig equipped with a flagship NVIDIA GPU, you c
 ### 2. Using a Cloud-Based AI Video Platform
 If you don't own a powerful PC and would rather not sink hours into technical setup, a dedicated AI video generation platform is the way to go. You simply create an account, add a few credits, and start generating videos right in your browser—much more cost-effective than shelling out for expensive hardware upfront. There are plenty of these platforms on the market today, and the one I've been using lately is **[WSdAI Platform](https://wavespeed.ai/?ref=18video)**.
 
+![](1.jpg)
