@@ -32,3 +32,19 @@ If you don't own a powerful PC and would rather not sink hours into technical se
 Once you're set up, head over to the AI Generator page to start creating your video. For this tutorial, select MiniMax H3 as your video model.
 
 ![](2.jpg)
+
+Enter your prompt on the left. If you're not sure how to describe an intimate or bold scene, you can ask an AI chatbot to draft a detailed, unfiltered prompt for you, then simply copy and paste it here. Keep in mind that some AI chat tools have strict content filters and won't generate mature or explicit prompts. In that case, you can try Grok—it has fewer restrictions and handles these types of requests much better. Below is a quick video generation test I made using this exact method—it’s super easy:
+
+![](3.jpg)
+
+## What to Do When LLMs Refuse to Generate NSFW Prompts? Try Uncensored Models
+
+As most AI creators know, mainstream closed-source large language models (LLMs) like ChatGPT and Claude come with strict content moderation policies. When you need help drafting prompts for mature or NSFW video generation, these platforms will usually reject the request. So, are there any viable alternatives?
+
+Yes. A common first step is switching to open-source models like Qwen or GLM. However, even out-of-the-box open-source models often come with built-in safety alignments and guardrails that limit what they can output.
+
+That’s where uncensored models come in. These are fine-tuned versions of open-source LLMs with their standard safety filters relaxed or removed, giving creators much more flexibility for unfiltered brainstorming and prompt writing. Platforms like Venice.ai host these uncensored open-source models directly in the browser, making it easy to generate detailed mature prompts without running into constant refusals.
+
+![](4.jpg)
+
+**Disclaimer: This article is intended solely for educational and technical discussion regarding generative AI video workflows and open-source model capabilities. It does not encourage or endorse the creation of explicit or adult content. Please ensure that your use of these technologies complies with all applicable local laws, platform terms of service, and ethical guidelines.**
