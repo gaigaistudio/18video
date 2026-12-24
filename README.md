@@ -47,4 +47,6 @@ That’s where uncensored models come in. These are fine-tuned versions of open-
 
 ![](4.jpg)
 
+**[Sign up for WSdAI Platform today and start creating uncensored AI videos](https://wavespeed.ai/?ref=18video)**
+
 **Disclaimer: This article is intended solely for educational and technical discussion regarding generative AI video workflows and open-source model capabilities. It does not encourage or endorse the creation of explicit or adult content. Please ensure that your use of these technologies complies with all applicable local laws, platform terms of service, and ethical guidelines.**
