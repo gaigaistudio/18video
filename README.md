@@ -20,7 +20,7 @@ Based on my research, one of the top-performing open-source AI video tools curre
 
 If you have a high-performance PC rig equipped with a flagship NVIDIA GPU, you can deploy the MiniMax H3 model entirely locally. The biggest advantage of running it locally is that beyond the hefty upfront hardware investment, you face virtually zero ongoing costs—making it ideal for studios and teams producing content at scale. However, local setup demands strong technical know-how, as well as plenty of time for troubleshooting and fine-tuning, which can be quite a hassle.
 
-### 2. Using a Cloud-Based AI Video Platform
+### 2. Using a Cloud-Based AI Video Platform (Recommended Way)
 If you don't own a powerful PC and would rather not sink hours into technical setup, a dedicated AI video generation platform is the way to go. You simply create an account, add a few credits, and start generating videos right in your browser—much more cost-effective than shelling out for expensive hardware upfront. There are plenty of these platforms on the market today, and the one I've been using lately is **[WSdAI Platform](https://wavespeed.ai/?ref=18video)**.
 
 ![](1.jpg)
