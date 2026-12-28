@@ -37,6 +37,10 @@ Enter your prompt on the left. If you're not sure how to describe an intimate or
 
 ![](3.jpg)
 
+## How Much Does It Cost? Just $0.60 for a 15-Second Video
+
+As for the cost everyone cares about most, under current pricing, generating a 15-second video takes only $0.60, and the platform also runs occasional discounts. Compared with spending thousands of dollars on a GPU setup or locking into a monthly subscription, pay-as-you-go trial costs are much lower—even a $5 top-up lets you run several test rounds, which makes it practical for validating prompts and visual quality.
+
 ## What to Do When LLMs Refuse to Generate NSFW Prompts? Try Uncensored Models
 
 As most AI creators know, mainstream closed-source large language models (LLMs) like ChatGPT and Claude come with strict content moderation policies. When you need help drafting prompts for mature or NSFW video generation, these platforms will usually reject the request. So, are there any viable alternatives?
